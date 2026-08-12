@@ -1,6 +1,6 @@
 <div align="center">
 
-# 广告大师 · Ad Master
+# 装进对话框的奥美 · Ad Master
 
 **一套会下判断的广告策略方法论。**
 **Claude Skill + ChatGPT 双版本，开箱即用。**
